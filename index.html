@@ -1,34 +1,186 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nakul Sen</title>
+<title>Nakul Sen | Trainer & Mentor</title>
+
 <style>
-body{
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 font-family:Arial,sans-serif;
-background:#f4f4f4;
-text-align:center;
-padding:50px;
 }
-h1{color:#0d6efd;}
-p{font-size:18px;}
-button{
-background:#0d6efd;
+
+body{
+background:#0f172a;
 color:white;
-padding:12px 25px;
-border:none;
-border-radius:8px;
-font-size:18px;
+}
+
+header{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+.container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+max-width:1200px;
+}
+
+img{
+width:330px;
+border-radius:25px;
+box-shadow:0 0 40px #00c3ff;
+}
+
+.text h1{
+font-size:55px;
+}
+
+.text h3{
+color:#38bdf8;
+margin:15px 0;
+}
+
+.text p{
+max-width:500px;
+line-height:28px;
+color:#ddd;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00c3ff;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+color:#111;
+}
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+width:280px;
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+}
+
+footer{
+background:#020617;
+padding:40px;
+text-align:center;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+.text{
+text-align:center;
+}
+.text h1{
+font-size:40px;
+}
+img{
+width:260px;
+}
 }
 </style>
+
 </head>
 <body>
 
-<h1>Welcome to Nakul Sen</h1>
-<p>Trainer | Mentor</p>
+<header>
 
-<button>Contact Me</button>
+<div class="container">
+
+<img src="nakul.png">
+
+<div class="text">
+
+<h1>Nakul Sen</h1>
+
+<h3>Trainer | Mentor</h3>
+
+<p>
+Helping students and young entrepreneurs learn new skills and grow faster.
+Welcome to my official website.
+</p>
+
+<a class="btn" href="tel:9755778287">Call Now</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<h1>My Services</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>Training</h2>
+<p>Professional Guidance & Personal Training.</p>
+</div>
+
+<div class="card">
+<h2>Mentorship</h2>
+<p>Career & Business Growth Support.</p>
+</div>
+
+<div class="card">
+<h2>Consultation</h2>
+<p>One to One Expert Advice.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Contact Me</h2>
+
+<br>
+
+<p>📞 9755778287</p>
+
+<p>📧 nakulsen050@gmail.com</p>
+
+<br>
+
+<p>© 2026 Nakul Sen</p>
+
+</footer>
 
 </body>
 </html>
